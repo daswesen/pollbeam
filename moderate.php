@@ -23,7 +23,8 @@ if (empty($_SESSION['is_mod'])) {
     <body style="font-family: sans-serif; max-width: 400px; margin: 100px auto;">
         <h2>Moderator Login</h2>
         <form method="post">
-            <input type="password" name="login_password" placeholder="Password" style="padding:8px; width:100%;">
+            <input type="text" name="login_user" value="moderator" autocomplete="username" aria-label="Username" style="padding:8px; width:100%; margin-bottom:8px;">
+            <input type="password" name="login_password" autocomplete="current-password" placeholder="Password" autofocus style="padding:8px; width:100%;">
             <button type="submit" style="margin-top:10px; padding:8px 16px;">Log in</button>
         </form>
     </body></html>
